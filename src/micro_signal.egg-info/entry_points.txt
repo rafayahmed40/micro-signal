@@ -1,0 +1,2 @@
+[console_scripts]
+micro-signal = micro_signal.main:cli
